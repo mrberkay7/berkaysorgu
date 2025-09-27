@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorgu Paneli</title>
+    <style>
+        .sorgu-paneli {
+            background-color: #f2f2f2;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin: 10px;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .sorgu-paneli h2 {
+            color: #333;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        .sorgu-paneli input[type="text"] {
+            padding: 5px;
+            width: 200px;
+            margin-right: 10px;
+        }
+        .sorgu-paneli button {
+            padding: 5px 10px;
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+        .sorgu-paneli button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="sorgu-paneli">
+        <h2>Giriş Kısmı</h2>
+        <input type="text" placeholder="Arama yapın...">
+        <button onclick="aramaYap()">Ara</button>
+    </div>
+
+    <script>
+        function aramaYap() {
+            const aramaMetni = document.querySelector('.sorgu-paneli input').value.trim();
+            if(aramaMetni) {
+                alert('Aradığınız: ' + aramaMetni);
+            } else {
+                alert('Lütfen bir metin girin.');
+            }
+        }
+    </script>
+</body>
+</html>
